@@ -1,0 +1,14 @@
+target/
+out/
+*.class
+report-*.txt
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
